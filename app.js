@@ -120,7 +120,7 @@
   const pvTitle = $("#pv-title");
   const pvSubtitle = $("#pv-subtitle");
   const pvCta = $("#pv-cta");
-  const dotsEl = $("#dots");
+  const dotsEl = $("#dots"); // optional — null if removed
   const device = $("#device");
 
   const dlg = $("#dlg-output");
@@ -221,7 +221,7 @@
       bgVideo.src = "";
       bgVideo.style.display = "none";
       bgImage.style.display = "none";
-      dotsEl.innerHTML = "";
+      if (dotsEl) dotsEl.innerHTML = "";
       return;
     }
 
@@ -257,13 +257,15 @@
       bgImage.style.display = "none";
     }
 
-    // dots
-    dotsEl.innerHTML = "";
-    screens.forEach((_, i) => {
-      const d = document.createElement("span");
-      d.className = "dot" + (i === selectedIndex ? " active" : "");
-      dotsEl.appendChild(d);
-    });
+    // dots (optional)
+    if (dotsEl) {
+      dotsEl.innerHTML = "";
+      screens.forEach((_, i) => {
+        const d = document.createElement("span");
+        d.className = "dot" + (i === selectedIndex ? " active" : "");
+        dotsEl.appendChild(d);
+      });
+    }
   }
 
   function renderAll() {

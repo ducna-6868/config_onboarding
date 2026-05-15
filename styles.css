@@ -183,22 +183,26 @@ legend { padding: 0 6px; color: var(--muted); font-size: 12px; text-transform: u
 
 .screen {
   position: relative; width: 100%; height: 100%;
-  border-radius: clamp(20px, 4.2cqh, 42px); overflow: hidden; background: #111;
+  border-radius: clamp(20px, 4.2cqh, 42px); overflow: hidden;
+  background: #000;
   container-type: size;
   container-name: screen;
+  display: flex; flex-direction: column;
 }
 
+/* Hero image area: 635/874 = 72.65% */
+.hero {
+  position: relative;
+  flex: 0 0 72.65%;
+  background: #000;
+}
 .bg { position: absolute; inset: 0; }
 .bg img, .bg video {
   position: absolute; inset: 0; width: 100%; height: 100%;
   object-fit: cover; display: block;
 }
-.overlay {
-  position: absolute; inset: 0;
-  background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.5) 75%, rgba(0,0,0,.9) 100%);
-}
 
-/* iOS-style status bar — sizes scale with screen container */
+/* iOS-style status bar — overlay on hero, scales with screen container */
 .status-bar {
   position: absolute; top: 0; left: 0; right: 0;
   height: clamp(28px, 5.2cqh, 50px);
@@ -228,38 +232,38 @@ legend { padding: 0 6px; color: var(--muted); font-size: 12px; text-transform: u
   width: 75%; background: currentColor; border-radius: 1.5px;
 }
 
+/* Bottom black text area — 239/874 ≈ 27.35% */
 .content {
-  position: absolute; inset: 0;
-  display: flex; flex-direction: column; justify-content: flex-end;
-  padding: clamp(20px, 4cqh, 36px) clamp(18px, 4cqw, 28px) clamp(20px, 4cqh, 32px);
+  flex: 0 0 27.35%;
+  background: #000;
+  color: #fff;
+  display: flex; flex-direction: column; justify-content: space-between;
+  padding: clamp(10px, 2cqh, 18px) clamp(18px, 5cqw, 28px) clamp(14px, 2.6cqh, 22px);
   z-index: 2;
 }
-.text-block { text-align: left; margin-bottom: clamp(12px, 2.4cqh, 20px); }
+.text-block { text-align: left; }
 .text-block h1 {
-  margin: 0 0 clamp(4px, 1cqh, 10px) 0;
-  font-size: clamp(16px, 3.2cqh, 26px);
+  margin: 0 0 clamp(4px, 0.9cqh, 8px) 0;
+  font-size: clamp(18px, 3.4cqh, 26px);
   line-height: 1.22; font-weight: 700;
   letter-spacing: -0.2px;
 }
 .text-block p {
   margin: 0;
-  font-size: clamp(11px, 1.9cqh, 16px);
-  line-height: 1.4; opacity: .9; font-weight: 500;
+  font-size: clamp(11px, 1.7cqh, 14px);
+  line-height: 1.35; opacity: .88; font-weight: 500;
 }
 
 .cta {
   appearance: none; border: 0;
-  padding: clamp(12px, 2.2cqh, 18px) 18px;
+  padding: clamp(13px, 2.2cqh, 18px) 18px;
   border-radius: 999px;
   width: 100%;
-  font-size: clamp(13px, 2.2cqh, 17px);
+  font-size: clamp(14px, 2.2cqh, 17px);
   font-weight: 600; cursor: pointer;
   letter-spacing: 0.1px;
+  margin-top: clamp(8px, 1.6cqh, 14px);
 }
-
-.dots { display: flex; gap: 6px; justify-content: center; margin-top: clamp(10px, 2cqh, 16px); }
-.dot { width: 6px; height: 6px; background: rgba(255,255,255,.35); border-radius: 50%; }
-.dot.active { background: #fff; width: 18px; border-radius: 3px; }
 
 /* DIALOG */
 dialog#dlg-output {
