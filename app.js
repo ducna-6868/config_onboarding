@@ -1,82 +1,82 @@
 (() => {
   const SAMPLE = [
     {
-      video_url: "",
-      video_first_frame: "https://static.apero.vn/content/uploads/elderly_woman_reading_while_using_magnifying_glass_7f8dd68cb8.jpg",
+      video_url: "https://static.apero.vn/content/uploads/vid1test3final_db04ad080f.mp4",
+      video_first_frame: "https://static.apero.vn/content/uploads/s2_ae0384ae31.webp",
       image_url: "",
       ani_image_url: "",
-      title: "Cinematic Magic 🎥",
+      title: "Do you still remember their last hug?",
       title_color: "#E6E0E9",
-      subtitle: "Create cinematic videos from images.",
+      subtitle: "AI-generated hugging videos made easy",
       subtitle_color: "#E6E0E9",
       button_cta: "Continue",
       button_cta_background_color: "#810913",
-      button_cta_text_color: "#FFFFFF"
+      button_cta_text_color: "#E6E0E9"
     },
     {
-      video_url: "",
-      video_first_frame: "https://static.apero.vn/cms-upload/iip032/Onboarding/onboarding_default_2.webp",
+      video_url: "https://static.apero.vn/cms-upload/iip032/Onboarding/compress2_720x1080.mp4",
+      video_first_frame: "https://static.apero.vn/cms-upload/iip032/Onboarding/compress2_720x1080_frame_at_0m0s.webp",
       image_url: "",
       ani_image_url: "",
-      title: "Vintage Memories 📸",
+      title: "What if the moments that never were… could be?",
       title_color: "#E6E0E9",
-      subtitle: "Retro style, feels like old movies.",
+      subtitle: "Just upload your photos — we’ll handle the rest",
       subtitle_color: "#E6E0E9",
       button_cta: "Continue",
       button_cta_background_color: "#810913",
-      button_cta_text_color: "#FFFFFF"
+      button_cta_text_color: "#E6E0E9"
     },
     {
-      video_url: "",
-      video_first_frame: "https://static.apero.vn/content/uploads/healthy_senior_man_standing_by_window_autumn_day_4e0e2474ed.jpg",
+      video_url: "https://static.apero.vn/cms-upload/iip032/Onboarding/compress3_720x1080.mp4",
+      video_first_frame: "https://static.apero.vn/cms-upload/iip032/Onboarding/compress3_720x1080_frame_at_0m0s.webp",
       image_url: "",
       ani_image_url: "",
-      title: "Fantasy Realm 🦄",
+      title: "One old photo can bring your whole family back together",
       title_color: "#E6E0E9",
-      subtitle: "Imaginative magical effects.",
+      subtitle: "Turn still photos into motion memories",
       subtitle_color: "#E6E0E9",
       button_cta: "Continue",
       button_cta_background_color: "#810913",
-      button_cta_text_color: "#FFFFFF"
+      button_cta_text_color: "#E6E0E9"
     },
     {
-      video_url: "",
-      video_first_frame: "https://static.apero.vn/content/uploads/portrait_smile_senior_man_sofa_with_health_wellness_comfort_nursing_home_relax_pride_elderly_person_armchair_lounge_with_happy_face_confidence_care_retirement_0a3ca7f922.jpg",
+      video_url: "https://static.apero.vn/cms-upload/iip032/Onboarding/compress4_720x1080.mp4",
+      video_first_frame: "https://static.apero.vn/cms-upload/iip032/Onboarding/compress4_720x1080_frame_at_0m0s.webp",
       image_url: "",
       ani_image_url: "",
-      title: "Hyper Realistic 🔍",
+      title: "Sometimes, we miss a moment—and carry that regret forever",
       title_color: "#E6E0E9",
-      subtitle: "Realistic videos with outstanding sharpness.",
+      subtitle: "",
       subtitle_color: "#E6E0E9",
       button_cta: "Continue",
       button_cta_background_color: "#810913",
-      button_cta_text_color: "#FFFFFF"
+      button_cta_text_color: "#E6E0E9"
     },
     {
-      video_url: "",
-      video_first_frame: "https://static.apero.vn/content/uploads/man_with_crossed_arms_laughing_78cd93175b.jpg",
+      video_url: "https://static.apero.vn/cms-upload/iip032/Onboarding/compress5_720x1080.mp4",
+      video_first_frame: "https://static.apero.vn/cms-upload/iip032/Onboarding/compress5_720x1080_frame_at_0m0s.webp",
       image_url: "",
       ani_image_url: "",
-      title: "Dreamy Aesthetic 🌙",
+      title: "You can’t change the past, but you can reshape it",
       title_color: "#E6E0E9",
-      subtitle: "Add dreamy, applied filters.",
+      subtitle: "",
       subtitle_color: "#E6E0E9",
       button_cta: "Continue",
       button_cta_background_color: "#810913",
-      button_cta_text_color: "#FFFFFF"
+      button_cta_text_color: "#E6E0E9"
     },
     {
-      video_url: "",
-      video_first_frame: "https://static.apero.vn/content/uploads/serious_elderly_man_light_blue_pullover_sitting_chair_d308215f37.jpg",
+      video_url: "https://static.apero.vn/cms-upload/iip032/Onboarding/compress6_720x1080.mp4",
+      video_first_frame: "https://static.apero.vn/cms-upload/iip032/Onboarding/compress6_720x1080_frame_at_0m0s.webp",
       image_url: "",
       ani_image_url: "",
-      title: "Abstract Motion 🎨",
+      title: "Turn that quiet love into something they can feel, too",
       title_color: "#E6E0E9",
-      subtitle: "Artistic object effects.",
+      subtitle: "",
       subtitle_color: "#E6E0E9",
       button_cta: "Start now",
       button_cta_background_color: "#810913",
-      button_cta_text_color: "#FFFFFF"
+      button_cta_text_color: "#E6E0E9"
     }
   ];
 
